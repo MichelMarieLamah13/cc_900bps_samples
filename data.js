@@ -1,0 +1,523 @@
+export const DATA = [
+    {
+        title: "No re-trained",
+        hide: false,
+        description: [],
+        content: [
+            {
+                id: "121-127105-0000",
+                transcription: "IT WAS THIS OBSERVATION THAT DREW FROM DOUGLAS NOT IMMEDIATELY BUT LATER IN THE EVENING A REPLY THAT HAD THE INTERESTING CONSEQUENCE TO WHICH I CALL ATTENTION",
+                path: "data/original/121-127105-0000.flac",
+                gender: "F",
+                title: "Original",
+                hide: false,
+                content: [
+                    {
+                        title: "8 features",
+                        path: "data/cc_sr_16_nf_100_fs_8_woq_e2e/121-127105-0000_cc_sr_16_nf_100_fs_8_woq_e2e.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd)",
+                        path: "data/cc_900bps/cvsd/no_train/121-127105-0000_cc_900bps_cvsd_no_train.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd_multi)",
+                        path: "data/cc_900bps/cvsd_multi/no_train/121-127105-0000_cc_900bps_cvsd_multi_no_train.flac",
+                        hide: false
+                    }
+                ]
+            },
+            {
+                id: "1320-122612-0008",
+                transcription: "THE EYES OF THE WHOLE PARTY FOLLOWED THE UNEXPECTED MOVEMENT AND READ THEIR SUCCESS IN THE AIR OF TRIUMPH THAT THE YOUTH ASSUMED",
+                path: "data/original/1320-122612-0008.flac",
+                gender: "M",
+                title: "Original",
+                hide: false,
+                content: [
+                    {
+                        title: "8 features",
+                        path: "data/cc_sr_16_nf_100_fs_8_woq_e2e/1320-122612-0008_cc_sr_16_nf_100_fs_8_woq_e2e.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd)",
+                        path: "data/cc_900bps/cvsd/no_train/1320-122612-0008_cc_900bps_cvsd_no_train.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd_multi)",
+                        path: "data/cc_900bps/cvsd_multi/no_train/1320-122612-0008_cc_900bps_cvsd_multi_no_train.flac",
+                        hide: false
+                    }
+                ]
+            },
+            {
+                id: "3570-5694-0005",
+                transcription: "UNDER THE TABU CERTAIN VICTUALS AND MORE PARTICULARLY CERTAIN BEVERAGES ARE STRICTLY RESERVED FOR THE USE OF THE SUPERIOR CLASS",
+                path: "data/original/3570-5694-0005.flac",
+                gender: "F",
+                title: "Original",
+                hide: false,
+                content: [
+                    {
+                        title: "8 features",
+                        path: "data/cc_sr_16_nf_100_fs_8_woq_e2e/3570-5694-0005_cc_sr_16_nf_100_fs_8_woq_e2e.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd)",
+                        path: "data/cc_900bps/cvsd/no_train/3570-5694-0005_cc_900bps_cvsd_no_train.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd_multi)",
+                        path: "data/cc_900bps/cvsd_multi/no_train/3570-5694-0005_cc_900bps_cvsd_multi_no_train.flac",
+                        hide: false
+                    }
+                ]
+            },
+            {
+                id: "260-123286-0006",
+                transcription: "WE ARE LOSING TIME AND THE FACT IS I HAVE NOT COME ALL THIS WAY TO TAKE A LITTLE SAIL UPON A POND ON A RAFT",
+                path: "data/original/260-123286-0006.flac",
+                gender: "M",
+                title: "Original",
+                hide: false,
+                content: [
+                    {
+                        title: "8 features",
+                        path: "data/cc_sr_16_nf_100_fs_8_woq_e2e/260-123286-0006_cc_sr_16_nf_100_fs_8_woq_e2e.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd)",
+                        path: "data/cc_900bps/cvsd/no_train/260-123286-0006_cc_900bps_cvsd_no_train.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd_multi)",
+                        path: "data/cc_900bps/cvsd_multi/no_train/260-123286-0006_cc_900bps_cvsd_multi_no_train.flac",
+                        hide: false
+                    }
+                ]
+            },
+            {
+                id: "8463-287645-0007",
+                transcription: "ANOTHER CASE SAID JOHN WESLEY WAS A LITTLE GIRL HALF GROWN WHO WAS WASHING WINDOWS UP STAIRS ONE DAY AND UNLUCKILY FELL ASLEEP IN THE WINDOW AND IN THIS POSITION WAS FOUND BY HER MISTRESS IN A RAGE THE MISTRESS HIT HER A HEAVY SLAP KNOCKED HER OUT OF THE WINDOW AND SHE FELL TO THE PAVEMENT AND DIED IN A FEW HOURS FROM THE EFFECTS THEREOF",
+                path: "data/original/8463-287645-0007.flac",
+                gender: "F",
+                title: "Original",
+                hide: false,
+                content: [
+                    {
+                        title: "8 features",
+                        path: "data/cc_sr_16_nf_100_fs_8_woq_e2e/8463-287645-0007_cc_sr_16_nf_100_fs_8_woq_e2e.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd)",
+                        path: "data/cc_900bps/cvsd/no_train/8463-287645-0007_cc_900bps_cvsd_no_train.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd_multi)",
+                        path: "data/cc_900bps/cvsd_multi/no_train/8463-287645-0007_cc_900bps_cvsd_multi_no_train.flac",
+                        hide: false
+                    }
+                ]
+            },
+            {
+                id: "1320-122617-0001",
+                transcription: "IN HIS RETURN TO THE CAMP HIS ACUTE AND PRACTISED INTELLECTS WERE INTENTLY ENGAGED IN DEVISING MEANS TO COUNTERACT A WATCHFULNESS AND SUSPICION ON THE PART OF HIS ENEMIES THAT HE KNEW WERE IN NO DEGREE INFERIOR TO HIS OWN",
+                path: "data/original/1320-122617-0001.flac",
+                gender: "M",
+                title: "Original",
+                hide: false,
+                content: [
+                    {
+                        title: "8 features",
+                        path: "data/cc_sr_16_nf_100_fs_8_woq_e2e/1320-122617-0001_cc_sr_16_nf_100_fs_8_woq_e2e.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd)",
+                        path: "data/cc_900bps/cvsd/no_train/1320-122617-0001_cc_900bps_cvsd_no_train.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd_multi)",
+                        path: "data/cc_900bps/cvsd_multi/no_train/1320-122617-0001_cc_900bps_cvsd_multi_no_train.flac",
+                        hide: false
+                    }
+                ]
+            },
+            {
+                id: "6829-68769-0004",
+                transcription: "BUT THEY COULD NOT HAVE PROVEN A CASE AGAINST LUCY IF SHE WAS INNOCENT AND ALL THEIR THREATS OF ARRESTING HER WERE PROBABLY MERE BLUFF",
+                path: "data/original/6829-68769-0004.flac",
+                gender: "F",
+                title: "Original",
+                hide: false,
+                content: [
+                    {
+                        title: "8 features",
+                        path: "data/cc_sr_16_nf_100_fs_8_woq_e2e/6829-68769-0004_cc_sr_16_nf_100_fs_8_woq_e2e.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd)",
+                        path: "data/cc_900bps/cvsd/no_train/6829-68769-0004_cc_900bps_cvsd_no_train.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd_multi)",
+                        path: "data/cc_900bps/cvsd_multi/no_train/6829-68769-0004_cc_900bps_cvsd_multi_no_train.flac",
+                        hide: false
+                    }
+                ]
+            },
+            {
+                id: "2300-131720-0008",
+                transcription: "EVERYTHING HE HAS DONE HAS BEEN AIMED AT THE CONSERVATION OF ENERGY THE CONTRACTION OF SPACE THE INTENSIFICATION OF CULTURE",
+                path: "data/original/2300-131720-0008.flac",
+                gender: "M",
+                title: "Original",
+                hide: false,
+                content: [
+                    {
+                        title: "8 features",
+                        path: "data/cc_sr_16_nf_100_fs_8_woq_e2e/2300-131720-0008_cc_sr_16_nf_100_fs_8_woq_e2e.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd)",
+                        path: "data/cc_900bps/cvsd/no_train/2300-131720-0008_cc_900bps_cvsd_no_train.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd_multi)",
+                        path: "data/cc_900bps/cvsd_multi/no_train/2300-131720-0008_cc_900bps_cvsd_multi_no_train.flac",
+                        hide: false
+                    }
+                ]
+            },
+            {
+                id: "8555-284447-0000",
+                transcription: "THEN HE RUSHED DOWN STAIRS INTO THE COURTYARD SHOUTING LOUDLY FOR HIS SOLDIERS AND THREATENING TO PATCH EVERYBODY IN HIS DOMINIONS IF THE SAILORMAN WAS NOT RECAPTURED",
+                path: "data/original/8555-284447-0000.flac",
+                gender: "F",
+                title: "Original",
+                hide: false,
+                content: [
+                    {
+                        title: "8 features",
+                        path: "data/cc_sr_16_nf_100_fs_8_woq_e2e/8555-284447-0000_cc_sr_16_nf_100_fs_8_woq_e2e.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd)",
+                        path: "data/cc_900bps/cvsd/no_train/8555-284447-0000_cc_900bps_cvsd_no_train.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd_multi)",
+                        path: "data/cc_900bps/cvsd_multi/no_train/8555-284447-0000_cc_900bps_cvsd_multi_no_train.flac",
+                        hide: false
+                    }
+                ]
+            },
+            {
+                id: "7021-79730-0001",
+                transcription: "TO SUPPOSE THAT THE OBJECT OF THIS WORK IS TO AID IN EFFECTING SUCH A SUBSTITUTION AS THAT IS ENTIRELY TO MISTAKE ITS NATURE AND DESIGN",
+                path: "data/original/7021-79730-0001.flac",
+                gender: "M",
+                title: "Original",
+                hide: false,
+                content: [
+                    {
+                        title: "8 features",
+                        path: "data/cc_sr_16_nf_100_fs_8_woq_e2e/7021-79730-0001_cc_sr_16_nf_100_fs_8_woq_e2e.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd)",
+                        path: "data/cc_900bps/cvsd/no_train/7021-79730-0001_cc_900bps_cvsd_no_train.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd_multi)",
+                        path: "data/cc_900bps/cvsd_multi/no_train/7021-79730-0001_cc_900bps_cvsd_multi_no_train.flac",
+                        hide: false
+                    }
+                ]
+            },
+        ]
+    },
+    {
+        title: "Re-trained",
+        hide: false,
+        description: [],
+        content: [
+            {
+                id: "121-127105-0000",
+                transcription: "IT WAS THIS OBSERVATION THAT DREW FROM DOUGLAS NOT IMMEDIATELY BUT LATER IN THE EVENING A REPLY THAT HAD THE INTERESTING CONSEQUENCE TO WHICH I CALL ATTENTION",
+                path: "data/original/121-127105-0000.flac",
+                gender: "F",
+                title: "Original",
+                hide: false,
+                content: [
+                    {
+                        title: "8 features",
+                        path: "data/cc_sr_16_nf_100_fs_8_woq_e2e/121-127105-0000_cc_sr_16_nf_100_fs_8_woq_e2e.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd)",
+                        path: "data/cc_900bps/cvsd/re_train/121-127105-0000_cc_900bps_cvsd_re_train.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd_multi)",
+                        path: "data/cc_900bps/cvsd_multi/re_train/121-127105-0000_cc_900bps_cvsd_multi_re_train.flac",
+                        hide: false
+                    }
+                ]
+            },
+            {
+                id: "1320-122612-0008",
+                transcription: "THE EYES OF THE WHOLE PARTY FOLLOWED THE UNEXPECTED MOVEMENT AND READ THEIR SUCCESS IN THE AIR OF TRIUMPH THAT THE YOUTH ASSUMED",
+                path: "data/original/1320-122612-0008.flac",
+                gender: "M",
+                title: "Original",
+                hide: false,
+                content: [
+                    {
+                        title: "8 features",
+                        path: "data/cc_sr_16_nf_100_fs_8_woq_e2e/1320-122612-0008_cc_sr_16_nf_100_fs_8_woq_e2e.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd)",
+                        path: "data/cc_900bps/cvsd/re_train/1320-122612-0008_cc_900bps_cvsd_re_train.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd_multi)",
+                        path: "data/cc_900bps/cvsd_multi/re_train/1320-122612-0008_cc_900bps_cvsd_multi_re_train.flac",
+                        hide: false
+                    }
+                ]
+            },
+            {
+                id: "3570-5694-0005",
+                transcription: "UNDER THE TABU CERTAIN VICTUALS AND MORE PARTICULARLY CERTAIN BEVERAGES ARE STRICTLY RESERVED FOR THE USE OF THE SUPERIOR CLASS",
+                path: "data/original/3570-5694-0005.flac",
+                gender: "F",
+                title: "Original",
+                hide: false,
+                content: [
+                    {
+                        title: "8 features",
+                        path: "data/cc_sr_16_nf_100_fs_8_woq_e2e/3570-5694-0005_cc_sr_16_nf_100_fs_8_woq_e2e.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd)",
+                        path: "data/cc_900bps/cvsd/re_train/3570-5694-0005_cc_900bps_cvsd_re_train.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd_multi)",
+                        path: "data/cc_900bps/cvsd_multi/re_train/3570-5694-0005_cc_900bps_cvsd_multi_re_train.flac",
+                        hide: false
+                    }
+                ]
+            },
+            {
+                id: "260-123286-0006",
+                transcription: "WE ARE LOSING TIME AND THE FACT IS I HAVE NOT COME ALL THIS WAY TO TAKE A LITTLE SAIL UPON A POND ON A RAFT",
+                path: "data/original/260-123286-0006.flac",
+                gender: "M",
+                title: "Original",
+                hide: false,
+                content: [
+                    {
+                        title: "8 features",
+                        path: "data/cc_sr_16_nf_100_fs_8_woq_e2e/260-123286-0006_cc_sr_16_nf_100_fs_8_woq_e2e.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd)",
+                        path: "data/cc_900bps/cvsd/re_train/260-123286-0006_cc_900bps_cvsd_re_train.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd_multi)",
+                        path: "data/cc_900bps/cvsd_multi/re_train/260-123286-0006_cc_900bps_cvsd_multi_re_train.flac",
+                        hide: false
+                    }
+                ]
+            },
+            {
+                id: "8463-287645-0007",
+                transcription: "ANOTHER CASE SAID JOHN WESLEY WAS A LITTLE GIRL HALF GROWN WHO WAS WASHING WINDOWS UP STAIRS ONE DAY AND UNLUCKILY FELL ASLEEP IN THE WINDOW AND IN THIS POSITION WAS FOUND BY HER MISTRESS IN A RAGE THE MISTRESS HIT HER A HEAVY SLAP KNOCKED HER OUT OF THE WINDOW AND SHE FELL TO THE PAVEMENT AND DIED IN A FEW HOURS FROM THE EFFECTS THEREOF",
+                path: "data/original/8463-287645-0007.flac",
+                gender: "F",
+                title: "Original",
+                hide: false,
+                content: [
+                    {
+                        title: "8 features",
+                        path: "data/cc_sr_16_nf_100_fs_8_woq_e2e/8463-287645-0007_cc_sr_16_nf_100_fs_8_woq_e2e.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd)",
+                        path: "data/cc_900bps/cvsd/re_train/8463-287645-0007_cc_900bps_cvsd_re_train.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd_multi)",
+                        path: "data/cc_900bps/cvsd_multi/re_train/8463-287645-0007_cc_900bps_cvsd_multi_re_train.flac",
+                        hide: false
+                    }
+                ]
+            },
+            {
+                id: "1320-122617-0001",
+                transcription: "IN HIS RETURN TO THE CAMP HIS ACUTE AND PRACTISED INTELLECTS WERE INTENTLY ENGAGED IN DEVISING MEANS TO COUNTERACT A WATCHFULNESS AND SUSPICION ON THE PART OF HIS ENEMIES THAT HE KNEW WERE IN NO DEGREE INFERIOR TO HIS OWN",
+                path: "data/original/1320-122617-0001.flac",
+                gender: "M",
+                title: "Original",
+                hide: false,
+                content: [
+                    {
+                        title: "8 features",
+                        path: "data/cc_sr_16_nf_100_fs_8_woq_e2e/1320-122617-0001_cc_sr_16_nf_100_fs_8_woq_e2e.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd)",
+                        path: "data/cc_900bps/cvsd/re_train/1320-122617-0001_cc_900bps_cvsd_re_train.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd_multi)",
+                        path: "data/cc_900bps/cvsd_multi/re_train/1320-122617-0001_cc_900bps_cvsd_multi_re_train.flac",
+                        hide: false
+                    }
+                ]
+            },
+            {
+                id: "6829-68769-0004",
+                transcription: "BUT THEY COULD NOT HAVE PROVEN A CASE AGAINST LUCY IF SHE WAS INNOCENT AND ALL THEIR THREATS OF ARRESTING HER WERE PROBABLY MERE BLUFF",
+                path: "data/original/6829-68769-0004.flac",
+                gender: "F",
+                title: "Original",
+                hide: false,
+                content: [
+                    {
+                        title: "8 features",
+                        path: "data/cc_sr_16_nf_100_fs_8_woq_e2e/6829-68769-0004_cc_sr_16_nf_100_fs_8_woq_e2e.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd)",
+                        path: "data/cc_900bps/cvsd/re_train/6829-68769-0004_cc_900bps_cvsd_re_train.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd_multi)",
+                        path: "data/cc_900bps/cvsd_multi/re_train/6829-68769-0004_cc_900bps_cvsd_multi_re_train.flac",
+                        hide: false
+                    }
+                ]
+            },
+            {
+                id: "2300-131720-0008",
+                transcription: "EVERYTHING HE HAS DONE HAS BEEN AIMED AT THE CONSERVATION OF ENERGY THE CONTRACTION OF SPACE THE INTENSIFICATION OF CULTURE",
+                path: "data/original/2300-131720-0008.flac",
+                gender: "M",
+                title: "Original",
+                hide: false,
+                content: [
+                    {
+                        title: "8 features",
+                        path: "data/cc_sr_16_nf_100_fs_8_woq_e2e/2300-131720-0008_cc_sr_16_nf_100_fs_8_woq_e2e.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd)",
+                        path: "data/cc_900bps/cvsd/re_train/2300-131720-0008_cc_900bps_cvsd_re_train.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd_multi)",
+                        path: "data/cc_900bps/cvsd_multi/re_train/2300-131720-0008_cc_900bps_cvsd_multi_re_train.flac",
+                        hide: false
+                    }
+                ]
+            },
+            {
+                id: "8555-284447-0000",
+                transcription: "THEN HE RUSHED DOWN STAIRS INTO THE COURTYARD SHOUTING LOUDLY FOR HIS SOLDIERS AND THREATENING TO PATCH EVERYBODY IN HIS DOMINIONS IF THE SAILORMAN WAS NOT RECAPTURED",
+                path: "data/original/8555-284447-0000.flac",
+                gender: "F",
+                title: "Original",
+                hide: false,
+                content: [
+                    {
+                        title: "8 features",
+                        path: "data/cc_sr_16_nf_100_fs_8_woq_e2e/8555-284447-0000_cc_sr_16_nf_100_fs_8_woq_e2e.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd)",
+                        path: "data/cc_900bps/cvsd/re_train/8555-284447-0000_cc_900bps_cvsd_re_train.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd_multi)",
+                        path: "data/cc_900bps/cvsd_multi/re_train/8555-284447-0000_cc_900bps_cvsd_multi_re_train.flac",
+                        hide: false
+                    }
+                ]
+            },
+            {
+                id: "7021-79730-0001",
+                transcription: "TO SUPPOSE THAT THE OBJECT OF THIS WORK IS TO AID IN EFFECTING SUCH A SUBSTITUTION AS THAT IS ENTIRELY TO MISTAKE ITS NATURE AND DESIGN",
+                path: "data/original/7021-79730-0001.flac",
+                gender: "M",
+                title: "Original",
+                hide: false,
+                content: [
+                    {
+                        title: "8 features",
+                        path: "data/cc_sr_16_nf_100_fs_8_woq_e2e/7021-79730-0001_cc_sr_16_nf_100_fs_8_woq_e2e.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd)",
+                        path: "data/cc_900bps/cvsd/re_train/7021-79730-0001_cc_900bps_cvsd_re_train.flac",
+                        hide: false
+                    },
+                    {
+                        title: "900 bps (cvsd_multi)",
+                        path: "data/cc_900bps/cvsd_multi/re_train/7021-79730-0001_cc_900bps_cvsd_multi_re_train.flac",
+                        hide: false
+                    }
+                ]
+            },
+        ]
+    },
+]
+
+export const NOTE = [
+    "In these experiments, we trained the <b>cognitive coding codec</b> without a quantizer, following an <b>end-to-end</b> training approach.",
+    "This training strategy was adopted to estimate the maximum quality the model could potentially achieve.",
+    "We experimented with feature dimensions ranging from <b>8</b> to <b>64</b>, increasing by a factor of <b>2</b> at each step.",
+    "The evaluation samples contain both <b>clean</b> and <b>noisy</b> speech."
+]
